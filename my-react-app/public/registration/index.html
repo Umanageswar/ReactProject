@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>College Admission Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>College Admission Registration Form</h2>
+
+    <form id="registrationForm">
+
+        <label>Full Name</label>
+        <input type="text" id="name">
+
+        <label>Father Name</label>
+        <input type="text" id="fatherName">
+
+        <label>Email</label>
+        <input type="text" id="email">
+
+        <label>Phone Number</label>
+        <input type="text" id="phone">
+
+        <label>Date of Birth</label>
+        <input type="date" id="dob">
+
+        <label>Gender</label>
+        <select id="gender">
+            <option value="">Select</option>
+            <option>Male</option>
+            <option>Female</option>
+            <option>Other</option>
+        </select>
+
+        <label>Department</label>
+        <select id="department">
+            <option value="">Select</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>MECH</option>
+        </select>
+
+        <label>Address</label>
+        <textarea id="address"></textarea>
+
+        <label>10th Marks (%)</label>
+        <input type="text" id="tenth">
+
+        <label>12th Marks (%)</label>
+        <input type="text" id="twelfth">
+
+        <label>Username</label>
+        <input type="text" id="username">
+
+        <label>Password</label>
+        <input type="password" id="password">
+
+        <label>Confirm Password</label>
+        <input type="password" id="confirmPassword">
+
+        <label class="terms">
+            <input type="checkbox" id="terms"> I agree to the terms & conditions
+        </label>
+
+        <button type="submit">Register</button>
+        <h3 class="counter">
+            Total Students Registered: <span id="count">0</span>
+        </h3>
+        <p id="error"></p>
+        <p id="success"></p>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
